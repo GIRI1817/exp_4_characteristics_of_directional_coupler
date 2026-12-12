@@ -70,7 +70,7 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1023" height="1280" alt="WhatsApp Image 2026-12-12 at 08 59 17" src="https://github.com/user-attachments/assets/70e3d2c2-ada4-4605-8aeb-2181c856bfbf" />
 
 
 ## Precautions
@@ -83,4 +83,4 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+Hence we measured the directivity and coupling factor for the given directional couplers.
